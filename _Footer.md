@@ -1,0 +1,1 @@
+OpenShaker by baddo & Claude - [Download](https://github.com/baddo-baddo/OpenShaker/releases/latest) - [Report a problem or share how it feels](https://github.com/baddo-baddo/OpenShaker/issues/new/choose) - [Source](https://github.com/baddo-baddo/OpenShaker) - MIT License
