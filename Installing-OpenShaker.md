@@ -8,7 +8,7 @@ How to download and install OpenShaker, what the installer does, and the first t
 
 1. Download **OpenShaker-Setup-&lt;version&gt;.exe** from the [latest release](https://github.com/baddo-baddo/OpenShaker/releases/latest). If your browser says the file isn't commonly downloaded, choose **Keep** (in Edge: **...** > **Keep** > **Show more** > **Keep anyway**).
 2. Double-click it. The installer is not code-signed, so Windows may show **"Windows protected your PC"**: click **More info**, then **Run anyway**.
-3. Click **Install**. That is the only screen.
+3. Click **Next**. That is the only screen, and it installs straight away.
 
 ## What the installer does
 
@@ -16,6 +16,8 @@ How to download and install OpenShaker, what the installer does, and the first t
 - There is **one screen** with two options, both ticked by default:
   - **Start OpenShaker with Windows (it waits in the notification area)**
   - **Create a desktop shortcut**
+
+  Run over an installed copy, the boxes start from what you have now instead, and unticking one removes that entry ([Updating by hand](Start-With-Windows-Updates-and-Uninstalling#updating-by-hand)).
 - A Start menu entry is always created.
 - OpenShaker **starts as soon as installation finishes and opens its window**. There is no "Finished" page. Closing the window keeps it running in the notification area.
 - The licence and third-party notices are installed next to the program.

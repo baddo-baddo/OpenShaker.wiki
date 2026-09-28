@@ -143,7 +143,7 @@ Each section follows the same pattern:
 
 ## Where these facts come from
 
-Everything in this guide was checked against the 1.0.0 code and shipped presets. For the technically curious:
+Everything in this guide was checked against the code and shipped presets. For the technically curious:
 
 - **Game data:** [Forza](https://github.com/baddo-baddo/OpenShaker/blob/main/openshaker/sources/forza.py#L18-L93), [Assetto Corsa EVO](https://github.com/baddo-baddo/OpenShaker/blob/main/openshaker/sources/ace.py#L40-L194), [BeamNG.drive](https://github.com/baddo-baddo/OpenShaker/blob/main/openshaker/sources/beamng.py#L118-L233), [Trackmania](https://github.com/baddo-baddo/OpenShaker/blob/main/openshaker/sources/trackmania.py#L416-L551)
 - **Presets:** [Forza Motorsport](https://github.com/baddo-baddo/OpenShaker/blob/main/profiles/forza_motorsport/profile.json), [Forza Horizon](https://github.com/baddo-baddo/OpenShaker/blob/main/profiles/forza_horizon/profile.json), [Assetto Corsa EVO](https://github.com/baddo-baddo/OpenShaker/blob/main/profiles/ace/profile.json), [BeamNG.drive](https://github.com/baddo-baddo/OpenShaker/blob/main/profiles/beamng/profile.json), [Trackmania](https://github.com/baddo-baddo/OpenShaker/blob/main/profiles/trackmania/profile.json). Each preset's `meta` section explains its choices.
